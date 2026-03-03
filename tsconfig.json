@@ -1,0 +1,42 @@
+{
+  // Visit https://aka.ms/tsconfig to read more about this file
+  "compilerOptions": {
+    "baseUrl": "src", // Project ka root folder
+    "paths": {
+      "ui-component/*": ["ui-component/*"],
+      "api/*": ["api/*"],
+      "store/*": ["store/*"],
+      "assets/*": ["assets/*"]
+    },
+    // File Layout
+    // "rootDir": "./src",
+    // "outDir": "./dist",
+
+    // Environment Settings
+    // React/Vite style config (browser app)
+    "target": "ESNext",
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+
+    "lib": ["DOM", "DOM.Iterable", "ESNext"],
+
+    // Other Outputs
+    "sourceMap": true,
+    "declaration": false,
+    "declarationMap": false,
+
+    // Stricter Typechecking Options
+    "noUncheckedIndexedAccess": true,
+    // "exactOptionalPropertyTypes": true,
+
+    // Style / safety options
+    "strict": false,
+    "jsx": "react-jsx",
+    "isolatedModules": true,
+
+    // Performance / compatibility
+    "skipLibCheck": true,
+    "allowJs": true,
+    "noEmit": true
+  }
+}
